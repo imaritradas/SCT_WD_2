@@ -1,5 +1,5 @@
 # SCT_WD_2 — Take: a scene timer for filmmakers
-**Live demo:** https://sct-wd-2-take.vercel.app/
+**Live demo:** https://sct-wd-2-take.vercel.app
 
 Task 2 of the Web Development internship at SkillCraft Technology.
 
